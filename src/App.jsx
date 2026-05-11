@@ -26,12 +26,17 @@ const USERS = [
 ]
 
 function App() {
+
   return (
     <>
       {USERS.length > 0 ? <h1>Liste des utilisateurs</h1> : <h1>Aucun utilisateur à afficher</h1>}
       {USERS.length > 0 && <p>Il y a {USERS.length} utilisateurs inscrits</p>}
       {USERS.map((user,index)=>{
-        return <Card key={index} user={user}/>
+        return (
+          <Card 
+            key={index} 
+            user={user} 
+          />)
       })}
     </>
   )
