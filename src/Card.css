@@ -3,3 +3,15 @@
     margin-bottom: 50px;
     padding: 20px;
 }
+
+.homme{
+    background-color: lightblue;
+}
+
+.femme{
+    background-color: pink;
+}
+
+.non-binaire{
+    background-color: lemonchiffon;
+}
