@@ -1,13 +1,14 @@
 import "./Card.css";
+import Like from "./Like"
 
 function Card({user}){
     
     function onMouseOver(event,classname){
-    event.target.classList.add(classname);
+    event.currentTarget.classList.add(classname);
     }
 
     function onMouseLeave(event,classname){
-    event.target.classList.remove(classname);
+    event.currentTarget.classList.remove(classname);
     }
     return (
         <article className={"card "+user.sexe}
@@ -26,6 +27,7 @@ function Card({user}){
             <p onMouseOver={(event)=>event.stopPropagation()}
                 onMouseLeave={(event)=>event.stopPropagation()}
             >{user.description}</p>
+            <Like />
         </article>
     )
 }

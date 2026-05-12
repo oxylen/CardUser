@@ -1,0 +1,12 @@
+.liked{
+    background-color: grey;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-self: center;
+}
+
+.like{
+    background-color: red;
+}
